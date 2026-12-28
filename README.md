@@ -1,3 +1,3 @@
-# Wildwood support pages
+# Letters from Wildwood support pages
 
-About, support and privacy pages for the Wildwood app, in English and Korean.
+About, support and privacy pages for the Letters from Wildwood app, in English and Korean.
